@@ -5,6 +5,7 @@ import sitemap from '@astrojs/sitemap';
 
 export default defineConfig({
   site: 'https://www.londondental.co.kr',
+  trailingSlash: 'always',
   i18n: {
     locales: ['en', 'ko'],
     defaultLocale: 'en',

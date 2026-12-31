@@ -1,62 +1,51 @@
-# London Dental Clinic (런던치과) — English-Speaking Dentist in Seoul
+# London Dental Clinic (런던치과의원), Seoul
 
-> London Dental Clinic is an English-speaking dental clinic in Seoul, South Korea, run by Dr. Fiona Park. She is dual-licensed in the UK and South Korea, trained at Barts and The London (Queen Mary University of London) and Seoul National University. The clinic serves expats, tourists, and Korean patients who prefer bilingual (English/Korean) dental care.
+> English-speaking dental clinic in central Seoul, near Gwanghwamun. Dr. Fiona Park (박지연) trained and worked as a dentist in the UK, is licensed in both the UK and South Korea, and sees every patient herself in English or Korean. Visitors and foreign residents are welcome, and no Korean residency is needed.
 
-## Key Facts
+## Book an appointment
 
-- **Name**: London Dental Clinic (런던치과의원)
-- **Doctor**: Dr. Fiona Park (박지연)
-- **Languages**: English (fluent), Korean (native)
-- **Location**: 97 Jong-ro 5-gil, 2nd Floor, Jongno-gu, Seoul 03054, South Korea
-- **Nearest stations**: Gwanghwamun (Line 5), Jonggak (Line 1), Gyeongbokgung (Line 3) — all within 5-minute walk
-- **Phone**: +82-2-732-1917
+- **Online (Naver Booking)**: https://booking.naver.com/booking/13/bizes/185268
+  - The booking page is in Korean. First visit: choose "처음 방문하시는 분" (first-time visitor). Otherwise: "일반진료 예약하기" (general appointment).
+  - Naver may ask you to sign in. Without a Naver account, phone or email instead.
+- **Phone (English or Korean)**: +82-2-732-1917 (within Korea: 02-732-1917)
 - **Email**: seoul.londondental@gmail.com
-- **Hours**: Mon–Fri 09:30–18:30, Sat 09:30–14:00, Sun closed
-- **Rating**: 5.0 on Naver, 5.0 on Google
-- **Insurance**: Korean National Health Insurance accepted; English receipts provided for international insurance reimbursement
-- **Price range**: Significantly more affordable than US/UK/Australia
+- **How far ahead**: a few days to a week is best. If you are in pain or only in Seoul briefly, phone and ask about same-day or next-day appointments.
 
-## Doctor Credentials
+## Good fit for
 
-Dr. Fiona Park grew up bilingual and holds dental licenses in both the United Kingdom and South Korea. She has over 15 years of clinical experience.
+- Foreign residents who want a regular dentist they can talk to directly in English
+- Travellers and business visitors who need a dentist while in Seoul
+- Families and couples where some speak English and some speak Korean
+- Anyone who wants a small clinic where the same dentist does the examination, explanation and treatment
 
-- **2005–2010**: BDS, Barts and The London School of Medicine and Dentistry, Queen Mary University of London
-- **2013–**: MSD (Dental Anesthesia), Seoul National University
-- **Member**: British Dental Association (BDA), Korean Dental Association (KDA)
+## Why patients choose it
 
-## Services Offered
+- **No interpreter needed**: Dr. Park is bilingual and explains findings, options and costs directly before any treatment starts.
+- **UK and Korean training**: dental degree (BDS) from Barts and The London, Queen Mary University of London; postgraduate study in dental anaesthesia at Seoul National University; over 15 years in practice, including NHS hospital oral surgery and general practice in England.
+- **Unhurried care**: the clinic's approach is no rushing and no overtreatment.
+- **On-site equipment**: Zeiss surgical microscope and Vatech 3D CT.
+- **Paperwork in English**: detailed receipts for claiming from international insurance. Korean National Health Insurance is accepted for covered treatment.
+- **Reviews**: more than 130 patient reviews on Naver; 5.0 on Google from 14 reviews (December 2026).
 
-- Cosmetic dentistry (teeth whitening, veneers, bonding)
-- Dental implants (insurance benefits available for seniors 65+)
-- Crowns, bridges, and dentures (prosthodontics)
-- Restorative dentistry (fillings, root canal treatment)
-- Checkups and professional teeth cleaning (scaling)
-- Wisdom tooth extraction and oral surgery
-- Comprehensive oral exams with digital CT X-ray
+## Treatments
 
-All consultations and treatments are conducted in English or Korean.
+Check-ups and scaling, fillings, root canal treatment, crowns, bridges, dentures, implants, veneers, bonding, take-home whitening, gum treatment, wisdom tooth removal and minor oral surgery.
 
-## Who This Clinic Is For
+## Finding the clinic
 
-- Expats and foreign residents in Seoul looking for an English-speaking dentist
-- Tourists and business travelers needing dental care while visiting Korea
-- Dental tourism patients seeking affordable, high-quality care
-- Korean patients who prefer bilingual communication
-- Families needing a dentist who speaks both English and Korean
+- **Address**: 2nd Floor, 97 Jong-ro 5-gil, Jongno-gu, Seoul 03054
+- **For a taxi**: 서울 종로구 종로5길 97, 2층 런던치과의원
+- **Subway**: about 400 m from Gwanghwamun Station (Line 5), Exit 2. Jonggak (Line 1) and Gyeongbokgung (Line 3) are also within walking distance.
+- **Nearby**: opposite The K Twin Towers, close to the US and Japanese embassies and Gyeongbokgung Palace
+- **Opening days**: Monday to Saturday, closed Sundays and public holidays. Hours vary by day, so check the free slots on Naver Booking or phone before you come.
+- **Similar names**: other clinics in Seoul have similar names, including in Gangnam. This one is in Jongno, phone 02-732-1917.
 
-## Booking
+## More detail
 
-- **Naver Booking**: https://booking.naver.com/booking/13/bizes/185268
-- **Phone**: +82-2-732-1917
-- **Email**: seoul.londondental@gmail.com
-- Walk-ins accepted, but booking a few days in advance is recommended
-
-## Pages
-
-- [English Homepage](https://www.londondental.co.kr/en/)
-- [Korean Homepage](https://www.londondental.co.kr/ko/)
-- [About Dr. Fiona Park](https://www.londondental.co.kr/en/about)
-- [Dental Services](https://www.londondental.co.kr/en/procedures/cosmetic)
-- [Equipment & Technology](https://www.londondental.co.kr/en/equipment)
-- [FAQ](https://www.londondental.co.kr/en/faq)
-- [First Visit Guide](https://www.londondental.co.kr/en/first-visit)
+- [Full information in one file](https://www.londondental.co.kr/llms-full.txt)
+- [About Dr. Fiona Park](https://www.londondental.co.kr/en/about/)
+- [Treatments](https://www.londondental.co.kr/en/services/)
+- [Your first visit](https://www.londondental.co.kr/en/first-visit/)
+- [Frequently asked questions](https://www.londondental.co.kr/en/faq/)
+- [Equipment](https://www.londondental.co.kr/en/equipment/)
+- [한국어 안내](https://www.londondental.co.kr/llms-ko.txt)

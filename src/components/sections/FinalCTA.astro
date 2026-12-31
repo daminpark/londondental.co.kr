@@ -1,6 +1,6 @@
 ---
 import { type Lang } from '../../i18n/languages';
-import { clinic } from '../../data/clinic';
+import { clinic, hoursText } from '../../data/clinic';
 
 interface Props {
   lang: Lang;
@@ -46,7 +46,7 @@ const phone = lang === 'ko' ? clinic.phone.domestic : clinic.phone.international
     </div>
 
     <p class="text-white/70 text-sm mt-6">
-      {lang === 'ko' ? '평일 09:30-18:30 · 토요일 09:30-14:00' : 'Weekdays 09:30-18:30 · Saturday 09:30-14:00'}
+      {hoursText(lang)}
     </p>
   </div>
 </section>

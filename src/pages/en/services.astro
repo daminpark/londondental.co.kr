@@ -48,7 +48,7 @@ const services = [
   title="Dental Services — English-Speaking Dentist in Seoul"
   description="Full range of dental services in English at London Dental Clinic, Seoul. Cosmetic dentistry, implants, whitening, crowns, root canals, checkups & more. Korean health insurance accepted."
   lang={lang}
-  canonicalPath="/en/services"
+  canonicalPath="/en/services/"
 >
   <section class="py-16 md:py-24 bg-white">
     <div class="max-w-4xl mx-auto px-4 sm:px-6">
@@ -62,7 +62,7 @@ const services = [
       <div class="space-y-6">
         {services.map((service) => (
           <a
-            href={`/en/procedures/${service.slug}`}
+            href={`/en/procedures/${service.slug}/`}
             class="group flex gap-5 p-6 bg-slate-50 rounded-xl hover:bg-brand-50 hover:shadow-md transition-all duration-300 border border-slate-100 hover:border-brand-200"
           >
             <div class="w-14 h-14 rounded-xl bg-white flex items-center justify-center flex-shrink-0 shadow-sm group-hover:bg-brand-100 transition-colors">

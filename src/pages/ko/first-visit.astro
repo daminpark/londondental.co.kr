@@ -6,6 +6,6 @@ const entry = await getEntry('pages', 'ko/first-visit');
 const { Content } = await render(entry!);
 ---
 
-<MarkdownLayout title={entry!.data.title} description={entry!.data.description} lang="ko" canonicalPath="/ko/first-visit">
+<MarkdownLayout title={entry!.data.title} description={entry!.data.description} lang="ko" canonicalPath="/ko/first-visit/">
   <Content />
 </MarkdownLayout>

@@ -6,7 +6,7 @@ lang: "en"
 
 #### Is there an English-speaking dentist in Seoul?
 
-Yes! London Dental Clinic is run by Dr. Fiona Park, who is fully fluent in both English and Korean. She trained at Barts and The London School of Medicine and Dentistry (Queen Mary University of London) and Seoul National University. She holds dental licenses in both the UK and South Korea, making her uniquely qualified to serve international patients in Seoul.
+Yes! London Dental Clinic is run by Dr. Fiona Park, who is fully fluent in both English and Korean. She trained at Barts and The London School of Medicine and Dentistry (Queen Mary University of London) and Seoul National University. She holds dental licenses in both the UK and South Korea, so you can discuss everything with her directly in English.
 
 #### Do you accept Korean health insurance?
 
@@ -16,17 +16,17 @@ Yes, we accept Korean National Health Insurance for covered procedures (scaling,
 
 We provide detailed English receipts and documentation for you to claim reimbursement from your international provider. Direct billing is typically not possible, but most international insurance providers accept our documentation for reimbursement.
 
-#### How much does dental care cost in Seoul?
+#### How much will my treatment cost?
 
-Dental care in Seoul is significantly more affordable than in the US, UK, or Australia. For example, dental implants and cosmetic procedures cost a fraction of Western prices while maintaining the same quality standards. We provide transparent pricing and will discuss all costs before beginning treatment.
+It depends on the treatment and whether Korean health insurance covers it. Dr. Park goes through the options and costs with you before anything begins, so you can decide first. If you'd like an idea beforehand, call or email us.
 
 #### Where is London Dental Clinic located?
 
 We are located at 97 Jong-ro 5-gil, 2nd Floor, Jongno-gu, Seoul (near Gwanghwamun). The clinic is a 5-minute walk from Gwanghwamun Station (Line 5), Jonggak Station (Line 1), and Gyeongbokgung Station (Line 3). We are close to Gyeongbok Palace, Gwanghwamun Square, and Cheonggyecheon Stream.
 
-#### How far in advance should I book?
+#### How do I book an appointment?
 
-Booking a few days to a week in advance is recommended, especially for specific times. Urgent cases will be accommodated as quickly as possible. You can book via Naver Booking or call us directly at +82-2-732-1917.
+Book online through [Naver Booking](https://booking.naver.com/booking/13/bizes/185268), call +82-2-732-1917, or email seoul.londondental@gmail.com. The Naver page is in Korean: for a first visit, choose "처음 방문하시는 분" (first-time visitor). If you don't have a Naver account, calling or emailing in English is easiest. A few days to a week ahead is best, and urgent cases are seen as quickly as possible.
 
 #### What dental services do you offer?
 
