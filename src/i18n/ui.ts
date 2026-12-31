@@ -57,9 +57,6 @@ export const ui = {
     'procedures.extractions': 'Extractions & Oral Surgery',
     'procedures.extractionsDesc': 'Safe removal of wisdom teeth and other problematic teeth.',
 
-    // Testimonials
-    'testimonials.title': 'What Our Patients Say',
-
     // Location
     'location.title': 'Visit Us',
     'location.subway': 'Subway:',
@@ -89,7 +86,7 @@ export const ui = {
     // Nav
     'nav.home': '홈',
     'nav.about': '원장 소개',
-    'nav.reviews': '후기',
+    'nav.reviews': '리뷰',
     'nav.whyUs': '왜 런던치과인가?',
     'nav.equipment': '첨단 장비',
     'nav.procedures': '진료 안내',
@@ -142,9 +139,6 @@ export const ui = {
     'procedures.checkupsDesc': '종합 구강 검진, 전문 스케일링, 잇몸 관리.',
     'procedures.extractions': '발치 & 구강 소수술',
     'procedures.extractionsDesc': '사랑니 및 문제 치아의 안전한 발치.',
-
-    // Testimonials
-    'testimonials.title': '고객 후기',
 
     // Location
     'location.title': '오시는 길',
