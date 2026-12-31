@@ -40,10 +40,17 @@ export const clinic = {
     },
     { days: ['Saturday'], label: { en: 'Sat', ko: '토' }, opens: '09:30', closes: '14:00' },
   ],
-  naverReviewCount: '130+',
+  // Snapshot from the public review pages. Naver shows a count but no average score.
+  reviews: {
+    naverCount: '130+',
+    googleScore: '5.0',
+    googleCount: '14',
+    checked: { en: 'December 2026', ko: '2026년 12월' },
+  },
   links: {
     naverBooking: 'https://booking.naver.com/booking/13/bizes/185268',
     naverMap: 'https://map.naver.com/p/search/%EB%9F%B0%EB%8D%98%EC%B9%98%EA%B3%BC%EC%9D%98%EC%9B%90/place/1400948670?c=15.00,0,0,0,dh&placePath=%3Fentry%253Dbmp',
+    googleMaps: 'https://maps.google.com/?cid=2033642456582291893',
     googleMapsEmbed: 'https://maps.google.com/maps?q=London%20Dental%20Clinic%2C%2097%20Jong-ro%205-gil%2C%20Susong-dong%2C%20Jongno-gu%2C%20Seoul%2C%20South%20Korea&t=m&z=15&output=embed&iwloc=near',
     instagram: 'https://www.instagram.com/london_dental/',
   },

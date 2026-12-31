@@ -11,13 +11,13 @@ This repository is public for portfolio review. It is not a reusable clinic temp
 
 ## Asset Boundaries
 
-- Clinic photos, doctor photos, logo files, review excerpts, business details, and university emblems are included only for this specific website and portfolio review.
+- Clinic photos, doctor photos, logo files, business details, and university emblems are included only for this specific website and portfolio review.
 - Do not reuse those assets in another project without explicit permission from the rights holder.
 - If this repo is forked, replace all clinic-specific assets and copy before publishing.
 
 ## Reviews And Claims
 
-- Patient reviews should be quoted sparingly and only from public review platforms.
+- Do not quote patient reviews or describe patients' treatment experiences. Korea's Medical Service Act, Article 56(2)2, restricts this in clinic advertising, and the clinic's own website counts. Show review counts and scores with a link to the source instead.
 - Ratings, review counts, hours, credentials, and insurance statements should be treated as a snapshot and re-verified before public launch.
 - Healthcare-adjacent copy should stay factual and avoid absolute claims such as "best", "perfect", or guaranteed outcomes.
 

@@ -14,7 +14,7 @@ For new patients, the first visit includes a full assessment. For existing patie
 
 #### Professional Cleaning (Scaling)
 
-One of the most common things patients tell us is that other clinics rush through their scaling in 5 minutes. At London Dental, Dr. Park takes her time — every cleaning is thorough and unhurried.
+Dr. Park takes her time over scaling, so every cleaning is thorough and unhurried.
 
 Professional cleaning removes plaque and calculus (tartar) that daily brushing can't reach. Regular cleanings are essential for preventing gum disease and maintaining overall oral health. Korean health insurance covers one scaling per year.
 
