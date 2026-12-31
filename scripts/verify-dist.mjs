@@ -32,7 +32,7 @@ function assertIncludes(content, snippet, label) {
   assert(content.includes(snippet), `${label} missing "${snippet}"`);
 }
 
-const routes = ['/en/', '/ko/', '/en/services', '/ko/services', '/en/faq', '/ko/privacy-policy'];
+const routes = ['/en/', '/ko/', '/en/services/', '/ko/services/', '/en/faq/', '/ko/privacy-policy/'];
 
 for (const route of routes) {
   const html = readRoute(route);
@@ -41,6 +41,7 @@ for (const route of routes) {
   assertIncludes(html, 'hreflang="ko"', `${route} Korean alternate`);
   assertIncludes(html, 'application/ld+json', `${route} structured data`);
   assertIncludes(html, '/llms.txt', `${route} LLM discovery`);
+  assertIncludes(html, 'ReserveAction', `${route} booking action`);
 }
 
 const llms = readDistFile('llms.txt');
@@ -57,7 +58,33 @@ assertIncludes(llmsKo, '박지연', 'llms-ko.txt');
 readDistFile('robots.txt');
 readDistFile('_headers');
 
-const hasSitemap = ['sitemap-index.xml', 'sitemap-0.xml'].some((fileName) => existsSync(join(dist, fileName)));
-assert(hasSitemap, 'Missing generated sitemap output');
+// Every page in the sitemap must name itself as canonical, and link only to pages that exist.
+const site = 'https://www.londondental.co.kr';
+const pageUrls = [...readDistFile('sitemap-0.xml').matchAll(/<loc>([^<]+)<\/loc>/g)].map((match) => match[1]);
+assert(pageUrls.length > 0, 'Sitemap is empty');
 
-console.log(`Verified ${routes.length} routes, LLM files, headers, robots, and sitemap output.`);
+function assertPage(path, label) {
+  assert(path.endsWith('/'), `${label} links to ${path} without a trailing slash (causes a redirect)`);
+  readRoute(path);
+}
+
+for (const url of pageUrls) {
+  const html = readRoute(url.replace(site, ''));
+  assertIncludes(html, `rel="canonical" href="${url}"`, `${url} canonical`);
+  for (const [, path] of html.matchAll(/href="(?:https:\/\/www\.londondental\.co\.kr)?(\/(?:en|ko)\b[^"#]*)/g)) {
+    assertPage(path, url);
+  }
+}
+
+const booking = 'https://booking.naver.com/booking/13/bizes/185268';
+for (const [name, content] of Object.entries({ 'llms.txt': llms, 'llms-full.txt': llmsFull, 'llms-ko.txt': llmsKo })) {
+  assertIncludes(content, booking, name);
+  for (const [, path] of content.matchAll(/https:\/\/www\.londondental\.co\.kr(\/(?:en|ko)\b[^\s)]*)/g)) {
+    assertPage(path, name);
+  }
+}
+
+// Without a 404 page, Cloudflare Pages answers every wrong address with the homepage.
+assertIncludes(readDistFile('404.html'), 'noindex', '404.html');
+
+console.log(`Verified ${pageUrls.length} pages, LLM files, headers, robots, 404 and sitemap output.`);

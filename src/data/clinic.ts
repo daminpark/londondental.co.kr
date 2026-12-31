@@ -27,13 +27,30 @@ export const clinic = {
   },
   postalCode: '03054',
   geo: {
-    latitude: 37.5725,
-    longitude: 126.979,
+    latitude: 37.5742,
+    longitude: 126.9791,
+  },
+  // Regular opening hours: the only place to edit them (site and structured data read this).
+  hours: [
+    {
+      days: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'],
+      label: { en: 'Mon–Fri', ko: '월–금' },
+      opens: '09:30',
+      closes: '18:30',
+    },
+    { days: ['Saturday'], label: { en: 'Sat', ko: '토' }, opens: '09:30', closes: '14:00' },
+  ],
+  // Snapshot from the public review pages. Naver shows a count but no average score.
+  reviews: {
+    naverCount: '130+',
+    googleScore: '5.0',
+    googleCount: '14',
+    checked: { en: 'December 2026', ko: '2026년 12월' },
   },
   links: {
     naverBooking: 'https://booking.naver.com/booking/13/bizes/185268',
     naverMap: 'https://map.naver.com/p/search/%EB%9F%B0%EB%8D%98%EC%B9%98%EA%B3%BC%EC%9D%98%EC%9B%90/place/1400948670?c=15.00,0,0,0,dh&placePath=%3Fentry%253Dbmp',
-    googleMaps: 'https://maps.google.com/?q=London%20Dental%20Clinic%20Seoul',
+    googleMaps: 'https://maps.google.com/?cid=2033642456582291893',
     googleMapsEmbed: 'https://maps.google.com/maps?q=London%20Dental%20Clinic%2C%2097%20Jong-ro%205-gil%2C%20Susong-dong%2C%20Jongno-gu%2C%20Seoul%2C%20South%20Korea&t=m&z=15&output=embed&iwloc=near',
     instagram: 'https://www.instagram.com/london_dental/',
   },
@@ -49,3 +66,6 @@ export const clinic = {
     naver: '', // To be obtained from Naver Search Advisor
   },
 } as const;
+
+export const hoursText = (lang: 'en' | 'ko') =>
+  clinic.hours.map((h) => `${h.label[lang]} ${h.opens}–${h.closes}`).join(' · ');

@@ -13,6 +13,7 @@ const t = useTranslations(lang);
 const phone = lang === 'ko' ? clinic.phone.domestic : clinic.phone.international;
 const address = lang === 'ko' ? clinic.address.ko.full : clinic.address.en.full;
 const currentPath = Astro.url.pathname;
+const home = getLocalizedPath(lang, '/');
 const year = new Date().getFullYear();
 ---
 
@@ -34,11 +35,11 @@ const year = new Date().getFullYear();
           {t('footer.siteLinks')}
         </h5>
         <ul class="space-y-2">
-          <li><a href="#home" class="hover:text-brand-400 transition-colors">{t('nav.home')}</a></li>
-          <li><a href="#about" class="hover:text-brand-400 transition-colors">{t('nav.about')}</a></li>
-          <li><a href="#why-us" class="hover:text-brand-400 transition-colors">{t('nav.whyUs')}</a></li>
-          <li><a href="#procedures" class="hover:text-brand-400 transition-colors">{t('nav.procedures')}</a></li>
-          <li><a href="#location" class="hover:text-brand-400 transition-colors">{t('nav.location')}</a></li>
+          <li><a href={`${home}#home`} class="hover:text-brand-400 transition-colors">{t('nav.home')}</a></li>
+          <li><a href={`${home}#about`} class="hover:text-brand-400 transition-colors">{t('nav.about')}</a></li>
+          <li><a href={`${home}#why-us`} class="hover:text-brand-400 transition-colors">{t('nav.whyUs')}</a></li>
+          <li><a href={getLocalizedPath(lang, '/services')} class="hover:text-brand-400 transition-colors">{t('nav.procedures')}</a></li>
+          <li><a href={`${home}#location`} class="hover:text-brand-400 transition-colors">{t('nav.location')}</a></li>
           <li><a href={getLocalizedPath(lang, '/faq')} class="hover:text-brand-400 transition-colors">{t('footer.faq')}</a></li>
           <li><a href={getLocalizedPath(lang, '/privacy-policy')} class="hover:text-brand-400 transition-colors">{t('footer.privacy')}</a></li>
         </ul>
