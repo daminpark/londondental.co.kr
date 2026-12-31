@@ -1,0 +1,36 @@
+---
+// Bilingual page outside /en/ and /ko/: the root address and the 404 page.
+import { clinic } from '../data/clinic';
+import '../styles/global.css';
+
+interface Props {
+  title: string;
+}
+
+const { title } = Astro.props;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{title}</title>
+    <slot name="head" />
+  </head>
+  <body class="bg-warm-50 text-slate-700 antialiased">
+    <main class="max-w-2xl mx-auto px-4 sm:px-6 py-16 space-y-8 leading-relaxed">
+      <img src="/images/logo-banner.svg" alt="London Dental Clinic" class="h-10" />
+      <slot />
+      <p class="flex flex-wrap gap-3 font-semibold">
+        <a href="/en/" class="py-3 px-6 rounded-lg bg-brand-600 text-white">English site</a>
+        <a href="/ko/" lang="ko" class="py-3 px-6 rounded-lg bg-brand-600 text-white">한국어 홈페이지</a>
+      </p>
+      <p>
+        <a href={clinic.links.naverBooking} class="underline">Book on Naver / 네이버 예약</a><br />
+        <a href={`tel:${clinic.phone.tel}`} class="underline">{clinic.phone.international}</a><br />
+        <a href={`mailto:${clinic.email}`} class="underline">{clinic.email}</a>
+      </p>
+    </main>
+  </body>
+</html>

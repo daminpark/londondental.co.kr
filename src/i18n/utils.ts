@@ -15,7 +15,7 @@ export function useTranslations(lang: Lang) {
 
 export function getLocalizedPath(lang: Lang, path: string): string {
   const cleanPath = path.startsWith('/') ? path : `/${path}`;
-  return `/${lang}${cleanPath}`;
+  return `/${lang}${cleanPath}`.replace(/\/?$/, '/');
 }
 
 export function getAlternateLang(lang: Lang): Lang {

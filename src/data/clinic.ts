@@ -27,9 +27,20 @@ export const clinic = {
   },
   postalCode: '03054',
   geo: {
-    latitude: 37.5725,
-    longitude: 126.979,
+    latitude: 37.5742,
+    longitude: 126.9791,
   },
+  // Regular opening hours: the only place to edit them (site and structured data read this).
+  hours: [
+    {
+      days: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'],
+      label: { en: 'Mon–Fri', ko: '월–금' },
+      opens: '09:30',
+      closes: '18:30',
+    },
+    { days: ['Saturday'], label: { en: 'Sat', ko: '토' }, opens: '09:30', closes: '14:00' },
+  ],
+  naverReviewCount: '130+',
   links: {
     naverBooking: 'https://booking.naver.com/booking/13/bizes/185268',
     naverMap: 'https://map.naver.com/p/search/%EB%9F%B0%EB%8D%98%EC%B9%98%EA%B3%BC%EC%9D%98%EC%9B%90/place/1400948670?c=15.00,0,0,0,dh&placePath=%3Fentry%253Dbmp',
@@ -48,3 +59,6 @@ export const clinic = {
     naver: '', // To be obtained from Naver Search Advisor
   },
 } as const;
+
+export const hoursText = (lang: 'en' | 'ko') =>
+  clinic.hours.map((h) => `${h.label[lang]} ${h.opens}–${h.closes}`).join(' · ');

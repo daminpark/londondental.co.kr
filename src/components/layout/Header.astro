@@ -13,14 +13,15 @@ const { lang, currentPath } = Astro.props;
 const t = useTranslations(lang);
 const phone = lang === 'ko' ? clinic.phone.domestic : clinic.phone.international;
 
+const home = getLocalizedPath(lang, '/');
 const navItems = [
-  { href: '#home', label: t('nav.home') },
-  { href: '#about', label: t('nav.about') },
-  { href: '#testimonials', label: t('nav.reviews') },
-  { href: '#procedures', label: t('nav.procedures') },
-  { href: '#why-us', label: t('nav.whyUs') },
-  { href: '#gallery', label: t('nav.gallery') },
-  { href: '#location', label: t('nav.location') },
+  { href: `${home}#home`, label: t('nav.home') },
+  { href: `${home}#about`, label: t('nav.about') },
+  { href: `${home}#testimonials`, label: t('nav.reviews') },
+  { href: `${home}#procedures`, label: t('nav.procedures') },
+  { href: `${home}#why-us`, label: t('nav.whyUs') },
+  { href: `${home}#gallery`, label: t('nav.gallery') },
+  { href: `${home}#location`, label: t('nav.location') },
 ];
 ---
 

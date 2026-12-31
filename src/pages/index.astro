@@ -1,27 +1,28 @@
 ---
-// Root page - redirects to /en/ or /ko/ based on browser language
+// Root address. Browsers go straight to /ko/ or /en/ by language; anything that
+// doesn't run JavaScript (most AI tools) gets a short summary with real links.
+import PlainLayout from '../layouts/PlainLayout.astro';
+import { clinic } from '../data/clinic';
 ---
 
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>London Dental Clinic | 런던치과</title>
-    <meta http-equiv="refresh" content="0;url=/en/" />
-    <link rel="alternate" hreflang="en" href="https://www.londondental.co.kr/en/" />
-    <link rel="alternate" hreflang="ko" href="https://www.londondental.co.kr/ko/" />
-    <link rel="alternate" hreflang="x-default" href="https://www.londondental.co.kr/en/" />
+<PlainLayout title="London Dental Clinic, Seoul | 런던치과의원">
+  <Fragment slot="head">
     <script is:inline>
-      const lang = (navigator.language || '').toLowerCase();
-      if (lang.startsWith('ko')) {
-        window.location.replace('/ko/');
-      } else {
-        window.location.replace('/en/');
-      }
+      window.location.replace((navigator.language || '').toLowerCase().startsWith('ko') ? '/ko/' : '/en/');
     </script>
-  </head>
-  <body>
-    <p>Redirecting... <a href="/en/">English</a> | <a href="/ko/">한국어</a></p>
-  </body>
-</html>
+    <meta name="description" content="English-speaking dentist near Gwanghwamun, Seoul. Dr. Fiona Park is licensed in the UK and Korea. 광화문 영어 진료 가능 치과, 박지연 원장." />
+    <link rel="canonical" href={new URL('/', Astro.site).href} />
+    <link rel="alternate" type="text/plain" href="/llms.txt" title="LLM Summary" />
+  </Fragment>
+
+  <h1 class="text-3xl font-bold text-slate-900 font-heading">London Dental Clinic, Seoul<br /><span lang="ko">런던치과의원</span></h1>
+  <p>
+    English-speaking dental clinic near Gwanghwamun in central Seoul. Dr. Fiona Park is licensed in both the UK and
+    South Korea and sees every patient herself, in English or Korean. Visitors and foreign residents are welcome.
+    Address: {clinic.address.en.full}.
+  </p>
+  <p lang="ko">
+    서울 광화문 인근의 영어 진료 가능 치과입니다. 영국과 한국 양국의 치과의사 면허를 보유한 박지연 원장이 한국어와 영어로
+    직접 진료합니다. 주소: {clinic.address.ko.full}.
+  </p>
+</PlainLayout>
